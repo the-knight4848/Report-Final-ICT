@@ -3,12 +3,7 @@
 # 🛡️ Cyber Law Presentation
 > Modern presentation about Cyber Law and Cybersecurity Regulations in Thailand
 
-![License](https://img.shields.io/badge/License-MIT-green)
-![PowerPoint](https://img.shields.io/badge/PowerPoint-Presentation-orange)
-![Language](https://img.shields.io/badge/Language-Thai-blue)
-![Status](https://img.shields.io/badge/Status-Completed-success)
 
----
 
 ## 📖 Overview
 
@@ -87,26 +82,12 @@ Cyber-Law-Presentation/
 
 ---
 
-## 🖥️ Preview
-
-> เพิ่มภาพตัวอย่างไว้ในโฟลเดอร์ `screenshots`
-
-```markdown
-![Cover](screenshots/cover.png)
-
-![Slide 5](screenshots/slide-05.png)
-
-![Slide 10](screenshots/slide-10.png)
-````
-
----
-
 ## 🚀 Getting Started
 
 1. Clone repository
 
 ```bash
-git clone https://github.com/yourusername/Cyber-Law-Presentation.git
+git clone https://github.com/the-knight4848/Cyber-Law-Presentation.git
 ```
 
 2. เปิดไฟล์
@@ -142,10 +123,10 @@ slides/CyberLaw.pptx
 
 ## 👨‍💻 Author
 
-**Your Name**
+**thongchai butngam**
 
-* Email: [your@email.com](mailto:your@email.com)
-* GitHub: https://github.com/yourusername
+* Email: [thongchai.bun@spumail.net]
+* GitHub: https://github.com/the-knight4848
 
 ---
 
